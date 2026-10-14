@@ -6,7 +6,7 @@
 
 - 分野：
 - 作成日：YYYY-MM-DD
-- 最終更新：YYYY-MM-DD
+- 最終更新：YYYY-MM-DD（日本時間。本文を更新した日に変更）
 - 情報の基準日・地域：
 - 学習対象：基礎／発展／専門
 - 完成度：Draft／Reviewed／Advanced
@@ -50,7 +50,7 @@
 参照できなかった資料は確認済みと書かない。
 
 ## 改訂履歴
-- YYYY-MM-DD：変更内容、検証状況。
+- YYYY-MM-DD：更新した章、変更内容、出典の検証状況。過去の記録は残す。
 
 ### 大規模なテーマ
 `notes/<field>/<topic>/README.md` を親目次とし、章ごとに `01-introduction.md` などへ分割する。
