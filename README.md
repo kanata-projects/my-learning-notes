@@ -1,38 +1,40 @@
-# My Learning Notes — 自分専用の体系的な学習ライブラリ
+# My Learning Notes — AIと育てる専門的な学習ライブラリ
 
-このリポジトリは、AIとの対話を出発点に、**宗教・政治・金融・起業・会社・科学技術**などを、後から独立して読める詳しい教材として蓄積・改訂するための知識ベースです。
+宗教、政治、金融、起業、会社、科学技術などを、**短いチャット要約でなく、自分で読み直せる体系的・詳細な教材**として蓄積するPrivateリポジトリ。
 
-> 目的は短い会話要約ではなく、定義・背景・原理・仕組み・根拠・事例・反論・応用までを体系的に学べる資料を育てること。文字数を増やすこと自体は目的としません。
+## 使い方
+1. 普段はChatGPTで自由に質問・議論・計算しながら学ぶ。
+2. 保存したいときだけ **「学習を保存して」** と送る。
+3. GitHub接続が利用できるAIがこのリポジトリの規約を読み、既存教材の検索・詳細な執筆・出典確認・統合・索引更新・コミットを行う。
+4. 結果として保存した教材リンク、変更概要、検証状況の報告を受け取る。
+5. 後日「〇〇を復習したい」「前に学んだ〇〇を教えて」と依頼できる。
 
-## 分野別目次
+**重要**：この短縮指示を別のChatGPTチャットでも安定して認識させるには、下記のプロジェクト指示をChatGPT側へ設定する必要があります。GitHubのAGENTS.md単独ではChatGPTの全チャットに自動適用されません。接続・権限が利用できない場合は保存できません。過去の別チャットを自動ですべて取得する仕組みでもありません。
 
-| 分野 | 保存先 | 例 |
-| --- | --- | --- |
-| 宗教・哲学 | [religion](notes/religion/README.md) | 教義、宗派、宗教史、哲学 |
-| 政治・制度 | [politics](notes/politics/README.md) | 政治制度、法律、国際政治 |
-| 金融・経済 | [finance](notes/finance/README.md) | 金利、銀行、資本市場、経済学 |
-| 起業 | [entrepreneurship](notes/entrepreneurship/README.md) | 顧客課題、事業モデル、資金調達 |
-| 会社・経営 | [business](notes/business/README.md) | 組織、会計、経営、労務 |
-| 科学技術 | [science-technology](notes/science-technology/README.md) | 物理、工学、AI、計算機 |
-| その他 | [other](notes/other/README.md) | 上記に収まらないテーマ |
+### ChatGPT「勉強」プロジェクトへの設定文（コピー用）
+> このプロジェクトではGitHubリポジトリ `so-o110/my-learning-notes` を学習知識ベースにします。通常の会話では自動保存せず、ユーザーが「学習を保存して」と言った場合にだけGitHubの `AGENTS.md` と参照先の規約を読み、現在参照できる会話を詳細な学習教材へ再構成して、既存資料に統合し保存してください。通常の作成・追記・目次修正は承認不要です。削除・大規模再編成・重要な主張の不確かな書換え・公開設定変更は確認してください。保存結果と未検証事項を報告し、接続できなければ正直に伝えてください。
 
-## 管理用ファイル
+## 分野
+| 領域 | 教材の索引 |
+| --- | --- |
+| 宗教・哲学 | [religion](notes/religion/README.md) |
+| 政治・法律・国際関係 | [politics](notes/politics/README.md) |
+| 金融・経済 | [finance](notes/finance/README.md) |
+| 起業・事業開発 | [entrepreneurship](notes/entrepreneurship/README.md) |
+| 会社・経営 | [business](notes/business/README.md) |
+| 科学技術 | [science-technology](notes/science-technology/README.md) |
+| その他 | [other](notes/other/README.md) |
 
-- [AGENTS.md](AGENTS.md)：AIによる編集・検証のルール
-- [NOTE_TEMPLATE.md](NOTE_TEMPLATE.md)：専門的な教材の標準書式
-- [WORKFLOW.md](WORKFLOW.md)：学習・調査・保存・復習の具体的な手順
-- [inbox](inbox/README.md)：未整理のメモと保留事項
-- [reviews](reviews/README.md)：問題演習、苦手分野、復習記録
-- [learning-log](learning-log/README.md)：学習した日・疑問・次に調べたいこと
+## ルールと設計
+- [AGENTS.md](AGENTS.md)：起動と権限の基本ルール
+- [WORKFLOW.md](WORKFLOW.md)：学習・保存・復習の手順
+- [QUALITY_STANDARDS.md](QUALITY_STANDARDS.md)：専門教材の品質基準
+- [TAXONOMY.md](TAXONOMY.md)：分野分類と重複の統合
+- [NOTE_TEMPLATE.md](NOTE_TEMPLATE.md)：教材のMarkdown雛形
+- [REVIEW_POLICY.md](REVIEW_POLICY.md)：復習の進め方
+- [inbox](inbox/README.md)：未整理のメモ
+- [learning-log](learning-log/README.md)：学習履歴
+- [reviews](reviews/README.md)：復習結果と弱点
 
-## 基本的な使い方
-
-1. ChatGPTでテーマを自由に深掘りする。
-2. 学習後「この会話を詳しい教材にしてGitHubの既存ノートと統合して」と依頼する。
-3. AIは既存資料を確認し、必要な調査・出典確認を行い、差分を説明する。
-4. ノートを新規作成または改訂し、GitHubにコミットする。
-5. 別の日にノートを読んで、自分の言葉で説明したり問題に答えたりする。
-
-**注意**：ChatGPTが過去の別チャットを完全に取得できるとは限りません。保存したいチャットの中で依頼し、参照可能な内容を明確にしてください。GitHubの資料は誤り得るため、重要事項は原典を再確認します。
-
-編集を始める前に [AGENTS.md](AGENTS.md) と [WORKFLOW.md](WORKFLOW.md) を読んでください。
+## 運用上の注意
+Private設定を維持し、秘密情報や不要な個人情報は保存しない。根拠・出典・情報時点を明記し、未確認事項は未確認と書く。詳しさと正確性を優先し、長さを目的としない。
