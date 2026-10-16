@@ -2,6 +2,16 @@
 
 何をいつ学び、何に疑問を持ち、次に何を調べたいかを記録します。専門教材そのものとは区別し、個人情報は必要以上に保存しません。
 
+## 2026-10-16
+
+- 学んだテーマ：ブラウザとWebサイト/Webアプリの違い、ソフトウェア・システムの分類、JavaScript/TypeScript/React/Next.js、App Router、レンダリングとHydration、SDK・RPC、Cookie/Session/JWT/トークン、Zod、SQLトランザクション・Rollback、Migration、Dockerと環境再現。
+- 関連教材：
+  - [Web・ソフトウェアの全体像](../notes/science-technology/web-foundations-and-terminology.md)
+  - [JavaScript・TypeScript・React・Next.js](../notes/science-technology/javascript-typescript-react-nextjs.md)
+  - [認証・データベース・Docker](../notes/science-technology/web-security-database-docker.md)
+- 理解の中心：プログラム・ソフトウェア・データ・開発用ライブラリ・通信／DBの仕組みは異なる分類。Dockerは単にバージョンを合わせるだけでなく、実行環境の分離・再現性にも役立つ。
+- 次に学べるテーマ：OSとCPUがプログラムを実行する過程、HTTPとサーバー、データベーススキーマ・RLSの演習、ローカルのコンテナ構成。
+
 ## 2026-10-14
 
 - 学んだテーマ：会社の給与決定、成果主義と360度評価、給与未払い、倒産、資金繰り、ランウェイ、経理・会計・財務。
