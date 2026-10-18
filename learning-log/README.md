@@ -2,6 +2,13 @@
 
 何をいつ学び、何に疑問を持ち、次に何を調べたいかを記録します。専門教材そのものとは区別し、個人情報は必要以上に保存しません。
 
+## 2026-10-18
+
+- 学んだテーマ：CI・GitHub Actions、YAMLとJSON、CLI・ターミナル・シェル、技術スタックと環境構築、Node.js・npm・パッケージ、shadcn/uiとRadix、プロトコル・SMTP・IETF、CDNとキャッシュ、Ubuntu、Route Handlers、null、pg_cron、HMAC識別、pgTAP、Mailpit、CAPTCHA、avatars bucket、provider。
+- 関連教材：[開発環境・CI・開発ツール](../notes/science-technology/development-environments-ci-tools.md)、[通信ルール・メール・CDN](../notes/science-technology/internet-protocols-email-cdn.md)、[Webアプリ実装・UI・セキュリティ・テスト](../notes/science-technology/web-implementation-security-testing.md)。
+- 理解の中心：「方式」と「それを実装するソフトウェア」、「データ形式」と「プログラム」、「通信規格」と「サービス」、「実装」と「実行環境」を区別する。
+- 次に学べるテーマ：実際のGitHub Actionsワークフローの読み方、HTTPの通信実習、Supabase AuthとRLSの具体的なテスト。
+
 ## 2026-10-16
 
 - 学んだテーマ：ブラウザとWebサイト/Webアプリの違い、ソフトウェア・システムの分類、JavaScript/TypeScript/React/Next.js、App Router、レンダリングとHydration、SDK・RPC、Cookie/Session/JWT/トークン、Zod、SQLトランザクション・Rollback、Migration、Dockerと環境再現。
