@@ -2,6 +2,13 @@
 
 何をいつ学び、何に疑問を持ち、次に何を調べたいかを記録します。専門教材そのものとは区別し、個人情報は必要以上に保存しません。
 
+## 2026-10-19
+
+- 学んだテーマ：ドメイン/TLD/サブドメイン・DNSの分散階層と起源・登録組織、インターネットとISP・回線設備（ONU・OLT・モデム・光ファイバー）、TCP/IP・HTTP/HTTPS/TLS・共通鍵/公開鍵、UDP・ポート番号、4層/OSI、Ethernet・MAC/ARP・LANスイッチ。
+- 関連教材：[ドメインとDNS](../notes/science-technology/domain-dns.md)、[通信設備・ISP](../notes/science-technology/network-infrastructure-isp.md)、[TCP/IP・HTTP・HTTPS・Ethernet](../notes/science-technology/tcp-ip-http-tls-ethernet.md)。
+- 理解の中心：標準プロトコル、ソフトウェアによる実装、実際の通信設備、事業者による運用は別物。IPがネットワーク間の宛先を、MACがリンク内の転送先を扱う。
+- 次に学べるテーマ：ルーティングテーブルとBGPの実演、TLS証明書の検証、Wiresharkでフレームとパケットを観察。
+
 ## 2026-10-18
 
 - 学んだテーマ：CI・GitHub Actions、YAMLとJSON、CLI・ターミナル・シェル、技術スタックと環境構築、Node.js・npm・パッケージ、shadcn/uiとRadix、プロトコル・SMTP・IETF、CDNとキャッシュ、Ubuntu、Route Handlers、null、pg_cron、HMAC識別、pgTAP、Mailpit、CAPTCHA、avatars bucket、provider。
