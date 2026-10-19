@@ -4,6 +4,10 @@
 
 ## 教材一覧
 
+| [ドメインとDNS](domain-dns.md) | ドメインの階層、URL、DNSリゾルバー・権威DNS・委任、ICANN・Verisign・JPRS、登録料 | 2026-10-19 |
+| [通信設備とISP：インターネットの実体](network-infrastructure-isp.md) | ISP・回線事業者、ONU・モデム・OLT、光ファイバー、家庭用ルーター、スイッチ、BGP・IX | 2026-10-19 |
+| [TCP/IP・HTTP・HTTPS・Ethernet・暗号](tcp-ip-http-tls-ethernet.md) | IPの2進数、通信の4層とOSI、TCP/UDP、ポート、HTTPS/TLS、公開鍵・共通鍵、MAC・ARP・スイッチ | 2026-10-19 |
+
 | 教材 | 主な内容・検索キーワード | 最終更新 |
 | --- | --- | --- |
 | [Web・ソフトウェアの全体像](web-foundations-and-terminology.md) | ブラウザ、Webサイト、Webアプリ、ソフトウェア、アプリ、システム、HTML/CSS、ライブラリ、フレームワーク、API、SDK、ディレクトリ | 2026-10-16 |
@@ -18,5 +22,8 @@
 2. 次に[フロントエンド・Next.js](javascript-typescript-react-nextjs.md)で具体的なプログラムを学ぶ。
 3. [開発環境・CLI・CI](development-environments-ci-tools.md)で開発の準備と自動化を学ぶ。
 4. [認証・DB・Docker](web-security-database-docker.md)でWebアプリの裏側を学ぶ。
-5. [通信・SMTP・CDN](internet-protocols-email-cdn.md)でネットワークと規格を学ぶ。
-6. [Route Handlers・UI・セキュリティ・テスト](web-implementation-security-testing.md)で各機能を結び付ける。
+5. [ドメイン・DNS](domain-dns.md)で名前解決の仕組みを理解する。
+6. [通信設備とISP](network-infrastructure-isp.md)で物理インフラと相互接続を学ぶ。
+7. [TCP/IP・HTTP・HTTPS・Ethernet](tcp-ip-http-tls-ethernet.md)で通信処理と暗号化を理解する。
+8. [通信・SMTP・CDN](internet-protocols-email-cdn.md)でメール配送・標準化・配信の応用を学ぶ。
+9. [Route Handlers・UI・セキュリティ・テスト](web-implementation-security-testing.md)で各機能を結び付ける。
