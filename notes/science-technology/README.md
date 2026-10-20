@@ -17,13 +17,20 @@
 | [通信ルール・メール・CDN](internet-protocols-email-cdn.md) | プロトコル、SMTP、SMTPサーバー、IMAP、IETF、RFC、通信規格の決まり方、CDN、Origin、キャッシュ | 2026-10-20 |
 | [Webアプリ実装・UI・セキュリティ・テスト](web-implementation-security-testing.md) | Route Handlers、null、shadcn/ui、Radix UI、ドロップダウン、provider、pg_cron、HMAC識別、CAPTCHA、avatars bucket、unit/pgTAP、Mailpit | 2026-10-20 |
 
-### 読む順番
-1. 最初に[全体像](web-foundations-and-terminology.md)で概念と分類を知る。
-2. 次に[フロントエンド・Next.js](javascript-typescript-react-nextjs.md)で具体的なプログラムを学ぶ。
-3. [開発環境・CLI・CI](development-environments-ci-tools.md)で開発の準備と自動化を学ぶ。
-4. [認証・DB・Docker](web-security-database-docker.md)でWebアプリの裏側を学ぶ。
-5. [ドメイン・DNS](domain-dns.md)で名前解決の仕組みを理解する。
-6. [通信設備とISP](network-infrastructure-isp.md)で物理インフラと相互接続を学ぶ。
-7. [TCP/IP・HTTP・HTTPS・Ethernet](tcp-ip-http-tls-ethernet.md)で通信処理と暗号化を理解する。
-8. [通信・SMTP・CDN](internet-protocols-email-cdn.md)でメール配送・標準化・配信の応用を学ぶ。
-9. [Route Handlers・UI・セキュリティ・テスト](web-implementation-security-testing.md)で各機能を結び付ける。
+### おすすめの読む順番（前提知識から順に）
+
+**Webアプリを作る仕組みを知りたい場合**
+1. [Web・ソフトウェアの全体像](web-foundations-and-terminology.md)：まずプログラム、OS、ブラウザ、サーバー、API、ライブラリの意味を知る。
+2. [JavaScript・TypeScript・React・Next.js](javascript-typescript-react-nextjs.md)：言語→型→画面の部品→アプリの枠組みの順に学ぶ。
+3. [開発環境とCI](development-environments-ci-tools.md)：コードを動かす環境、パッケージ、コマンド、テストの自動化を学ぶ。
+4. [Webアプリの裏側](web-security-database-docker.md)：API・認証・データベースをつなぎ、Dockerへ進む。
+5. [Webアプリ実装・UI・セキュリティ・テスト](web-implementation-security-testing.md)：すでに学んだ仕組みを使う応用編。
+
+**インターネット通信の仕組みを知りたい場合**
+1. [Web・ソフトウェアの全体像](web-foundations-and-terminology.md)：ブラウザやサーバーを先に理解する。
+2. [通信設備とISP](network-infrastructure-isp.md)：通信が通る現実の設備を知る。
+3. [TCP/IP・HTTP・HTTPS・Ethernet](tcp-ip-http-tls-ethernet.md)：IP、通信の層、ルーターなどの基本的な役割を学ぶ。
+4. [ドメインとDNS](domain-dns.md)：IPアドレスを理解してから名前解決を学ぶ。
+5. [通信ルール・メール・CDN](internet-protocols-email-cdn.md)：メール配送・通信規格・高速配信へ進む。
+
+※ この順番は**推奨順**であり、各教材も初出の重要語に説明を付けて単独で読めるようにする。
