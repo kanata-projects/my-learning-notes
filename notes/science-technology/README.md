@@ -7,7 +7,7 @@
 
 | 教材 | 主な内容・検索キーワード | 最終更新 |
 | --- | --- | --- |
-| [ドメインとDNS](domain-dns.md) | ドメインの階層、URL、DNSリゾルバー・権威DNS・委任、ICANN・Verisign・JPRS、登録料 | 2026-10-20 |
+| [ドメインとDNS](domain-dns.md) | ドメインの階層、URL、DNSリゾルバー・権威DNS・委任、ICANN・Verisign・JPRS、登録料 | 2026-10-21 |
 | [通信設備とISP：インターネットの実体](network-infrastructure-isp.md) | ISP・回線事業者、ONU・モデム・OLT、光ファイバー、家庭用ルーター、スイッチ、BGP・IX | 2026-10-21 |
 | [TCP/IP・HTTP・HTTPS・Ethernet・暗号](tcp-ip-http-tls-ethernet.md) | IPの2進数、通信の4層とOSI、TCP/UDP、ポート、HTTPS/TLS、公開鍵・共通鍵、MAC・ARP・スイッチ | 2026-10-21 |
 | [Web・ソフトウェアの全体像](web-foundations-and-terminology.md) | ブラウザ、Webサイト、Webアプリ、ソフトウェア、アプリ、システム、HTML/CSS、ライブラリ、フレームワーク、API、SDK、ディレクトリ | 2026-10-21 |
