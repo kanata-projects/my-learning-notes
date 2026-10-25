@@ -54,6 +54,10 @@ Webページが自分の画面に届くまでを、現実の通信設備から�
 
 その後、会社の役割が分かりにくければ[会社組織の基本](notes/business/organization-basics.md)、収益や資金管理が分かりにくければ[経理・会計・財務](notes/business/accounting-finance-basics.md)を読み、起業の教材に戻ると理解しやすくなります。
 
+### E. 宗教・キリスト教を学ぶ
+
+まず[キリスト教入門：神・イエス・救いと「なぜ信じるのか」](notes/religion/christianity-faith-salvation-foundations.md)を読んでください。神・聖書・イエスという基礎から、罪と救い、信仰の意味、「信じると得をするから信じるのか」「神を信じなくてもよいのでは」という根本的な疑問まで順に学べます。詳しいテーマ別入口は[宗教・哲学の教材一覧](notes/religion/README.md)にあります。
+
 ## この順番は絶対ではありません
 
 すでに理解している教材は飛ばして構いません。目的はすべてを機械的に読むことではなく、**必要な基礎を先に理解してから次に進むこと**です。
@@ -62,6 +66,7 @@ Webページが自分の画面に届くまでを、現実の通信設備から�
 
 ## 全教材から探す
 
+- [宗教・哲学の教材一覧・読む順番](notes/religion/README.md)
 - [科学技術の教材一覧・読む順番](notes/science-technology/README.md)
 - [会社・経営の教材一覧・読む順番](notes/business/README.md)
 - [起業の教材一覧・読む順番](notes/entrepreneurship/README.md)
